@@ -4,7 +4,9 @@
 
 ## 遊び方
 
-`docs/index.html` をブラウザで開くだけで遊べます。GitHub Pages: https://sakanayuki.github.io/cc_momotaro_td/ビルドも外部ライブラリも不要です（フォントのみ Google Fonts から読み込み）。
+ブラウザで遊ぶ: https://sakanayuki.github.io/cc_momotaro_td/
+
+`docs/index.html` をブラウザで開くだけで遊べます。ビルドも外部ライブラリも不要です（フォントのみ Google Fonts から読み込み）。
 
 - 光っている場所をタップすると、家来（いぬ・さる・きじ）を呼べます
 - 家来をタップすると、強化（旗が1本 → 2本）またはかえす（使ったきびだんごの約半分が戻る）を選べます
